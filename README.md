@@ -1,3 +1,5 @@
+
+
 # eggExample
 
 egg demo project
@@ -26,7 +28,7 @@ $ EGG_SERVER_ENV=prod npm start
 ### npm scripts
 
 - Use `npm run lint` to check code style.
-- Use `npm test` to run unit test.
+- Use `npm test` to run lint fixes and unit tests.
 - Use `npm run autod` to auto detect dependencies upgrade, see [autod](https://www.npmjs.com/package/autod) for more detail.
 
 
